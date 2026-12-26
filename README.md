@@ -1,70 +1,43 @@
-# 🛡️ Cybersecurity Strategy & Plan of Action – CSIA 485 Capstone (Project 1)
+# Cybersecurity strategy and plan of action
 
-This repository contains my final project for **CSIA 485: Cybersecurity Management and Policy Capstone** at the University of Maryland Global Campus. The project presents a comprehensive cybersecurity strategy and implementation plan developed for the fictional acquisition of Island Banking Services by Padgett-Beale, Inc.
+Part 1 of 3 of my capstone for CSIA 485 at University of Maryland Global Campus. Next: [Implementation plan](https://github.com/edisonm86/Implementation-Plan) · [Board presentation](https://github.com/edisonm86/Summary-Presentation)
 
-## 📘 Project Context
+**[Read the full report (PDF, 24 pages)](Cyber%20Security%20Plan%20of%20Action.pdf)**
 
-Padgett-Beale acquired the digital assets of a bankrupt foreign financial firm, Island Banking Services, which had no formal cybersecurity program and a history of criminal misconduct. As part of the M&A team, I was tasked with designing a full-scope cybersecurity program for the new subsidiary, **PBI Financial Services (PBI-FS)**.
+## The scenario
 
-## 🔍 Deliverables
+Padgett-Beale, a hospitality company, buys the assets of Island Banking Services, a bankrupt financial firm. The bank had no security program, and insider crime had gone unnoticed for some time. My job was to design the security program for the new subsidiary, PBI Financial Services (PBI-FS).
 
-- [Cyber Security Plan of Action.pdf](https://github.com/edisonm86/Cybersecurity-Strategy-Plan-of-Action/blob/0ce2542abfa0fa721fd3ee82224163021f7f315b/Cyber%20Security%20Plan%20of%20Action.pdf)
-Full report with:
-  - **Gap Analysis** of inherited cybersecurity weaknesses
-  - **Legal and Regulatory Requirements Analysis** (GLBA, SOX, BSA, etc.)
-  - **Risk Register** with 10+ mapped risks using NIST CSF and SP 800-53
-  - **Cybersecurity Strategy** featuring 5 core initiatives
-  - **12-Month Implementation Timeline** with phases, tools, and resource estimates
-  - **Executive Recommendation Memo**
+## What I found
 
-## 🧠 Core Strategy Areas
+The gap analysis turned up ten problems, and each became an entry in the risk register with a severity rating, a NIST CSF mapping, and the regulations it touches. Three of the most severe:
 
-1. **Establish Cybersecurity Governance**  
-   Formalize leadership, roles, policies, and compliance monitoring.
+| ID | Risk | Severity | NIST CSF | Regulation |
+|---|---|---|---|---|
+| 001 | No cybersecurity governance | 5 | ID.GV-1 | GLBA, SOX |
+| 003 | Weak access controls | 5 | PR.AC-1 | GLBA, SOX |
+| 006 | Unencrypted customer data | 5 | PR.DS-2 | GLBA |
 
-2. **Implement Security Awareness Training**  
-   Mandatory org-wide and role-specific training with phishing simulations.
+## What I recommended
 
-3. **Deploy Identity and Access Management (IAM)**  
-   RBAC, MFA, and automated user provisioning with tools like Okta.
+The work runs over 12 months, with some overlap between phases:
 
-4. **Launch Security Monitoring & Incident Response**  
-   Deploy SIEM (e.g., Splunk), IDS/IPS, and SOC operations.
+| Months | Phase |
+|---|---|
+| 1–3 | **Governance:** appoint a CISO, form a governance committee, publish policies |
+| 3–5 | **Training:** security awareness and insider threat training, with phishing simulations |
+| 5–7 | **Identity and access:** role-based access, MFA, automated provisioning |
+| 6–9 | **Monitoring and response:** SOC, SIEM, live incident response |
+| 8–12 | **Infrastructure:** replace legacy systems, encrypt data, test disaster recovery |
 
-5. **Modernize Infrastructure & Secure Network Architecture**  
-   Patch legacy systems, encrypt sensitive data, and implement segmented networks.
+The report also covers the legal analysis (GLBA, SOX, BSA, SEC, IRS) and closes with a recommendation memo to the CEO.
 
+## References
 
-## 🗂️ Supporting Frameworks & Standards
-
-- **NIST Cybersecurity Framework (CSF) v1.1**
-- **NIST SP 800-53 Rev 5**
-- **People, Process, Technology (PPT) Model**
-- **Confidentiality, Integrity, Availability (CIA Triad)**
-- **U.S. Regulations**: GLBA, SOX, BSA, SEC, IRS
-
-## 📈 Risk Register Sample (excerpt)
-
-| Risk ID | Description                          | Category  | Severity | NIST CSF Subcategory | Regulation |
-|---------|--------------------------------------|-----------|----------|-----------------------|------------|
-| 001     | No cybersecurity governance          | Process   | 5        | ID.GV-1               | GLBA, SOX  |
-| 003     | Weak access controls & IAM           | Technology| 5        | PR.AC-1               | GLBA, SOX  |
-| 006     | Unencrypted customer data            | Technology| 5        | PR.DS-2               | GLBA       |
-
-(See full Risk Register in the attached PDF above)
-
-## 🧾 References
-
-- [NIST CSF v1.1](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf)
-- [NIST SP 800-53 Rev 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [GLBA Summary](https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act)
-
-## 📝 Author
-
-**Edison Maniwang**  
-B.S. in Cybersecurity Management & Policy  
-[LinkedIn](https://www.linkedin.com/in/edisonmaniwang) | [Credly Security+](https://www.credly.com/badges/6870d092-d469-4c43-a4d2-5378cd4adf0a/linked_in_profile)
+[NIST CSF v1.1](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf) · [NIST SP 800-53 Rev. 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf) · [FTC guidance on GLBA](https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act)
 
 ---
 
-> _This project is an academic simulation. All scenarios, companies, and names are fictional unless otherwise cited._
+Edison Maniwang · [LinkedIn](https://www.linkedin.com/in/edisonmaniwang)
+
+*Academic project. The companies and scenario are fictional.*
